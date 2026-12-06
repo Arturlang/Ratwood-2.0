@@ -128,10 +128,18 @@
 		var/image/over = image(I.icon, I.icon_state)
 		over.transform = matrix() * 0.7 
 		switch(current_step)
-			if(1) { over.pixel_x = -7; over.pixel_y = 7 }   // NW
-			if(2) { over.pixel_x = 7;  over.pixel_y = 7 }   // NE
-			if(3) { over.pixel_x = 7;  over.pixel_y = -7 }  // SE
-			if(4) { over.pixel_x = -7; over.pixel_y = -7 }  // SW
+			if(1) // NW
+				over.pixel_x = -7
+				over.pixel_y = 7
+			if(2) // NE
+				over.pixel_x = 7
+				over.pixel_y = 7
+			if(3) // SE
+				over.pixel_x = 7
+				over.pixel_y = -7
+			if(4) // SW
+				over.pixel_x = -7
+				over.pixel_y = -7
 		add_overlay(over)
 
 	if(!req_reagent)

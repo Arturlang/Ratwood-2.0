@@ -564,7 +564,7 @@
 					return
 				else
 					if(!indexed && !correct && !cursedblood)
-						(I.marquevalue -= 4) += bonuses
+						I.marquevalue += bonuses - 4
 						budget2change(I.marquevalue, user, "MARQUE")
 						record_round_statistic(STATS_MARQUES_MADE, I.marquevalue)
 					if(correct)

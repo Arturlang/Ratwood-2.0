@@ -11,7 +11,7 @@
  * - Instant LOSE: 1-2-3 sequence OR any pair with at least one 1.
  */
 
-/proc/dwarven_dice_eval(list/rolled) as list
+/proc/dwarven_dice_eval(list/rolled)
 	var/list/result = list(
 		"instant_win" = FALSE,
 		"instant_lose" = FALSE,

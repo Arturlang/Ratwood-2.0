@@ -56,7 +56,7 @@
 				out[j] = t
 	return out
 
-/proc/dice_poker_eval(list/hand) as list
+/proc/dice_poker_eval(list/hand)
 	var/list/result = list(
 		"rank" = DICE_POKER_RANK_NOTHING,
 		"name" = "Nothing",

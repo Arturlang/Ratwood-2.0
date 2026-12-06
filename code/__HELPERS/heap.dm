@@ -41,8 +41,7 @@
 	var/heap_len = length(L)
 	if(. > heap_len)
 		. = 0
-	else if(. + 1 > heap_len) { ;; } // . = index * 2, no-op
-	else if((L[. + 1].f - L[.].f) < 0)
+	else if(. + 1 <= heap_len && (L[. + 1].f - L[.].f) < 0)
 		. += 1
 
 	while(. > 0 && (L[.].f - L[index].f) < 0)
@@ -51,8 +50,7 @@
 		. = index * 2
 		if(. > heap_len)
 			. = 0
-		else if(. + 1 > heap_len) { ;; } // . = index * 2, no-op
-		else if((L[. + 1].f - L[.].f) < 0)
+		else if(. + 1 <= heap_len && (L[. + 1].f - L[.].f) < 0)
 			. += 1
 
 //Replaces a given node so it verify the heap condition
